@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive WorkSphere | Hub de Performance Yaoundé</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a; 
+            --gold: #c5a059;    
+            --white: #ffffff;
+            --bg-light: #f8fafc;
+            --accent-green: #166534;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Montserrat', sans-serif; color: var(--primary); background: var(--bg-light); line-height: 1.6; scroll-behavior: smooth; }
+
+        header {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 15px 8%;
+            display: flex; justify-content: space-between; align-items: center;
+            position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 800; color: var(--primary); text-decoration: none; }
+        .logo span { color: var(--gold); }
+        nav a { margin-left: 20px; text-decoration: none; color: var(--primary); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
+
+        .hero {
+            height: 70vh;
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; color: white; padding: 0 10%;
+        }
+
+        /* Section Étages */
+        .floors-section { padding: 80px 8%; background: var(--white); }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; }
+        .section-title .bar { width: 50px; height: 3px; background: var(--gold); margin: 15px auto; }
+
+        .floor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .floor-card { border: 1px solid #eee; padding: 30px; border-radius: 12px; transition: 0.3s; position: relative; }
+        .floor-card h3 { font-family: 'Playfair Display', serif; color: var(--gold); margin-bottom: 10px; }
+        
+        /* 4ème Étage Spécial */
+        .sky-floor { 
+            grid-column: 1 / -1; 
+            background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%); 
+            color: white; border: none; padding: 50px; border-radius: 15px;
+        }
+        .view-badge { display: inline-block; background: var(--gold); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; margin-bottom: 15px; }
+
+        /* Services Grid */
+        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; padding: 80px 8%; }
+        .info-box { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.03); border-top: 4px solid var(--gold); }
+        .info-box h3 { font-family: 'Playfair Display', serif; margin-bottom: 20px; }
+        .service-list { list-style: none; }
+        .service-list li { margin-bottom: 12px; display: flex; align-items: center; font-size: 0.95rem; color: #444; }
+        .service-list li::before { content: "★"; color: var(--gold); margin-right: 12px; font-size: 0.8rem; }
+
+        /* Highlight Afterwork */
+        .event-banner { background: var(--gold); color: white; padding: 20px; text-align: center; font-weight: 600; letter-spacing: 1px; }
+
+        footer { background: var(--primary); color: white; padding: 50px 8%; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">EXECUTIVE <span>WORKSPHERE</span></a>
+        <nav>
+            <a href="#etages">Architecture</a>
+            <a href="#services">Services</a>
+            <a href="#mission">Impact Social</a>
+        </nav>
+    </header>
+
+    <div class="event-banner">
+        📅 AFTERWORK HEBDOMADAIRE : Chaque vendredi au Sky-Lounge dès 17h00.
+    </div>
+
+    <section class="hero">
+        <h1>L'Excellence Opérationnelle à 180°.</h1>
+        <p>Garantissez la continuité de vos affaires dans le premier hub autonome de Yaoundé, au service du projet <strong>"UN JEUNE, UN EMPLOI"</strong>.</p>
+    </section>
+
+    <section id="etages" class="floors-section">
+        <div class="section-title">
+            <h2>Répartition des 5 Niveaux (R+4)</h2>
+            <div class="bar"></div>
+        </div>
+
+        <div class="floor-grid">
+            <div class="floor-card">
+                <h3>RDC : Centre de Commande</h3>
+                <p>Accueil VIP, Conciergerie, et <strong>Espace Immersion</strong>. Accès sécurisé par carte magnétique dès l'entrée.</p>
+            </div>
+            <div class="floor-card">
+                <h3>Étage 1 : Business Suites</h3>
+                <p>Suites professionnelles climatisées pour consultants. Sérénité et confidentialité garanties.</p>
+            </div>
+            <div class="floor-card">
+                <h3>Étage 2 : Corporate Hub</h3>
+                <p>Espaces de travail collaboratifs pour entreprises et administration mutualisée C.A.P Valoris.</p>
+            </div>
+            <div class="floor-card">
+                <h3>Étage 3 : Stratégie & Formation</h3>
+                <p>Le cœur du projet <strong>Un Jeune, Un Emploi</strong> : Salles connectées pour la valorisation des compétences.</p>
+            </div>
+            
+            <div class="floor-card sky-floor">
+                <div class="view-badge">LE SOMMET DE L'EXCELLENCE</div>
+                <h3 style="color: var(--gold);">Étage 4 : Sky-Lounge Panoramique</h3>
+                <p>Une vue imprenable à 180° sur <strong>la capitale aux 7 collines</strong>. Découvrez Yaoundé autrement pour vos rendez-vous d'affaires et nos afterworks exclusifs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="details-grid">
+        <div class="info-box">
+            <h3>Continuité Totale</h3>
+            <ul class="service-list">
+                <li><strong>Énergie :</strong> Groupe électrogène haute performance (Relais automatique).</li>
+                <li><strong>Eau :</strong> Forage industriel avec système de filtration intégré.</li>
+                <li><strong>Connectivité :</strong> Fibre optique très haut débit (Double adduction).</li>
+                <li><strong>Sécurité :</strong> Accès par <strong>Carte Magnétique cryptée</strong> et surveillance 24h/7j.</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h3>Service Exécutif</h3>
+            <ul class="service-list">
+                <li><strong>Parking Sécurisé :</strong> Capacité optimisée pour résidents et visiteurs.</li>
+                <li><strong>Lavage Auto Premium :</strong> Service de nettoyage sur place pendant vos heures de travail.</li>
+                <li><strong>Afterwork Hebdomadaire :</strong> Networking et détente tous les vendredis au 4ème étage.</li>
+                <li><strong>Projet Social :</strong> 100% des bénéfices soutiennent <strong>Un Jeune, Un Emploi</strong>.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo" style="color: white; margin-bottom: 20px;">EXECUTIVE <span>WORKSPHERE</span></div>
+        <p>Périphérie de Yaoundé | +237 XXX XXX XXX</p>
+        <p style="opacity: 0.6; margin-top: 20px; font-size: 0.8rem;">Une initiative de C.A.P Valoris - Bâtir l'excellence pour la capitale aux 7 collines.</p>
+    </footer>
+
+</body>
+</html>
